@@ -1,1 +1,124 @@
-# MS7
+# MS7 — CampusMeal
+
+> **Working template — native evidence pending.** This page organizes the MS7 deliverable. Figma is the visual reference; it is not evidence that the native screens already match the design. Replace all PENDING fields with verified results before submission.
+
+## 1. Value proposition extension
+
+Reference: [MS6 value proposition](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/wiki/MS6#value-proposition).
+
+| Required explanation | Team response | Supporting screen / evidence |
+|---|---|---|
+| How do smart features generate value? | PENDING: explain how comparing Cook / Walk / Order helps students balance cost, time and ingredients close to expiration. Distinguish planned logic from implemented functionality. | PENDING |
+| How do context-aware (CAS) features generate value? | PENDING: explain how location, current time, available time, budget and preferences change the alternatives offered and benefit the user. | PENDING |
+
+## 2. Authoritative design references
+
+- [CampusMealUI — Figma design](https://www.figma.com/design/n5XwiFX9JwaGvr9pkhoO0L/CampusMealUI?node-id=0-1)
+- [Interactive prototype — open in Figma](https://www.figma.com/proto/n5XwiFX9JwaGvr9pkhoO0L/CampusMealUI?node-id=20-96&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=18%3A9&show-proto-sidebar=1)
+- [Fundamentos — base palette](https://www.figma.com/design/n5XwiFX9JwaGvr9pkhoO0L/CampusMealUI?node-id=27-284)
+- [MS6 — fonts, icons, images and navigation](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/wiki/MS6)
+
+Use these references when implementing the native UI. Prototype screenshots must be labelled as Figma references; simulator/device screenshots must be labelled with their platform.
+
+## 3. Applying the MS6 visual system
+
+### 3.1 Colour palette
+
+The following base values were read from the Figma Fundamentos frame. Apply the semantic tokens and component states from the design; do not replace the palette with platform-default colours.
+
+| Base colour | HEX | Role in Fundamentos | Native verification |
+|---|---|---|---|
+| CampusMeal Orange | `#E6791C` | Primary action and brand | PENDING |
+| Yellow | `#F1C002` | Accents and medium urgency | PENDING |
+| Terracotta | `#984511` | High urgency and emphasis | PENDING |
+| Sand | `#D3BDA6` | Borders and warm surfaces | PENDING |
+| Light Gray | `#F3F5F4` | Screen background | PENDING |
+
+**Implementation check:** compare actual buttons, surfaces, borders, selected states and urgency indicators with the corresponding Figma components. The five base colours do not replace the derived ramps or semantic tokens. Record any deliberate platform adaptation and its rationale.
+
+### 3.2 Typography
+
+Typeface: **Inter**. Preserve the existing hierarchy from MS6; verify line wrapping and enlarged text on each platform.
+
+| Figma style | Size / line height | Weight |
+|---|---|---|
+| Display/L | 32 / 40 | Bold |
+| Heading/XL | 24 / 32 | Bold |
+| Heading/L | 20 / 28 | Semibold |
+| Heading/M | 17 / 24 | Semibold |
+| Body/L | 16 / 24 | Regular |
+| Body/M | 15 / 22 | Regular |
+| Body/S | 13 / 18 | Regular |
+| Label/L | 16 / 20 | Semibold |
+| Label/M | 14 / 18 | Medium |
+| Label/S | 12 / 16 | Semibold |
+| Caption | 11 / 14 | Medium |
+
+These are Figma reference values in pixels. Native font integration and scaling: **PENDING evidence**.
+
+### 3.3 Icons, images and components
+
+- Comparison: Material Symbols Rounded, outlined, weight 400, 24 × 24 — `skillet` (Cook), `directions_walk` (Walk), `delivery_dining` (Order), with visible text labels.
+- Preserve the shared Home / Inventory / Decide / Profile navigation symbols from the design. Not all existing icons belong to the Material Symbols library.
+- Reproduce the appropriate Button, TextField, Chip, UrgencyBadge, StatusPill, AppBar and BottomNav components.
+- Preserve the design's illustrative artwork. Any new photographs need an appropriate licence and source; missing photographs should have the specified neutral fallback.
+- Keep price, time and distance outside imagery. Explain status through text and symbols as well as colour.
+
+**Native assets, licences and component screenshots:** PENDING.
+
+## 4. Native screen evidence
+
+The rubric requires **2 × X views**, where X is the assessed group's size. Confirm how the requirement is counted across platform subgroups. The four rows below are an initial evidence template, not a declaration that the complete screen requirement is satisfied.
+
+| Figma reference | What to demonstrate | Android / Kotlin evidence | iOS / Swift evidence | Owner / issue |
+|---|---|---|---|---|
+| 05 Home | Visual hierarchy, overview cards, actions and bottom navigation | PENDING screenshot + code link | PENDING screenshot + code link | PENDING |
+| 08 Configurar contexto / Set context | Form controls, budget/time inputs, selection states and primary action | PENDING screenshot + code link | PENDING screenshot + code link | PENDING |
+| 09 Restaurantes / Restaurants | Restaurant cards, cost/time information and navigation to detail | PENDING screenshot + code link | PENDING screenshot + code link | PENDING |
+| 11 Comparación / Comparison | Cook / Walk / Order alternatives, icons and comparison hierarchy | PENDING screenshot + code link | PENDING screenshot + code link | PENDING |
+
+Add rows for every additional view included in the agreed scope. This wiki belongs to the Kotlin repository; link the corresponding Swift wiki and code when available.
+
+### Evidence block — duplicate for each implemented screen
+
+- **Screen name / Figma frame:** PENDING
+- **Purpose:** PENDING
+- **Platform and responsible member:** PENDING
+- **Figma reference image:** PENDING — attach a labelled design image
+- **Native screenshot:** PENDING — attach the actual simulator/device screenshot
+- **Applied UI/UX:** PENDING — identify colours, text styles, icons, images and components used
+- **Navigation:** PENDING — entry point, actions, destination and back behaviour
+- **States demonstrated:** PENDING — distinguish implemented states from mock data or planned states
+- **Differences from Figma and rationale:** PENDING
+- **Issue / PR / commit:** PENDING
+
+## 5. Navigation fidelity
+
+Reference: [MS6 navigational patterns](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/wiki/MS6#navigational-patterns).
+
+| Pattern in the reference | Verification in the native prototype |
+|---|---|
+| Home / Inventory / Decide / Profile as peer tab destinations | PENDING — verify selected state and tab behaviour |
+| Forward navigation and back within a flow | PENDING — check the actual Figma destinations; document omitted screens |
+| Context → location permission → restaurants → detail → comparison | PENDING — identify which steps are implemented in the selected scope |
+| Loading, no results, denied location, offline and session-expired states | PENDING — show applicable states and recovery actions; do not claim missing ones |
+
+## 6. Related architecture and repository work
+
+- [Existing Sprint 2 architecture documentation](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/wiki/SPRINT-2)
+- [Kotlin issues](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/issues)
+- Swift repository and wiki: **PENDING**
+- Components, deployment and class diagrams with rationale: **PENDING verification / links**
+- Architectural pattern implemented per platform: **PENDING code evidence**
+- GitHub Projects, milestones, deadlines and peer-reviewed PRs: **PENDING links**
+
+## 7. Completion checklist
+
+- [ ] The team has completed the smart-feature and CAS value explanations.
+- [ ] The screen count and platform scope are confirmed.
+- [ ] Native screens apply the Figma colours, Inter typography, icons, imagery and navigation.
+- [ ] Every included screen has real native evidence and a responsible member.
+- [ ] Differences between design and implementation are documented.
+- [ ] Code, architecture and collaboration links are available.
+- [ ] All PENDING fields are resolved or replaced with an explicit, accurate limitation.
+- [ ] The wiki link is submitted in Bloque Neón before the deadline.
