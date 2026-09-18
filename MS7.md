@@ -26,11 +26,11 @@ The following base values were read from the Figma Fundamentos frame. Apply the 
 
 | Base colour | HEX | Role in Fundamentos | Native verification |
 |---|---|---|---|
-| CampusMeal Orange | `#E6791C` | Primary action and brand | PENDING |
-| Yellow | `#F1C002` | Accents and medium urgency | PENDING |
-| Terracotta | `#984511` | High urgency and emphasis | PENDING |
-| Sand | `#D3BDA6` | Borders and warm surfaces | PENDING |
-| Light Gray | `#F3F5F4` | Screen background | PENDING |
+| CampusMeal Orange | `#E6791C` | Primary action and brand | <img width="260" alt="brand500 verification" src="https://github.com/user-attachments/assets/7bc0e48c-b105-4792-b19b-d7a538b0e5fa" /> |
+| Yellow | `#F1C002` | Accents and medium urgency | <img width="260" alt="accent500 verification" src="https://github.com/user-attachments/assets/b0102f7b-cb05-4b89-8339-2c6fd5d2df5d" /> |
+| Terracotta | `#984511` | High urgency and emphasis | <img width="260" alt="brand700 verification" src="https://github.com/user-attachments/assets/ba47d84c-01c5-42de-9c04-293ca8e388b4" /> |
+| Sand | `#D3BDA6` | Borders and warm surfaces | <img width="260" alt="sand300 verification" src="https://github.com/user-attachments/assets/408e84c6-c936-409f-8219-8e4909a22380" /> |
+| Light Gray | `#F3F5F4` | Screen background | <img width="260" alt="neutral50 verification" src="https://github.com/user-attachments/assets/1d974c15-8b1f-4a1f-9ebc-de3ee6a5db4f" /> |
 
 **Implementation check:** compare actual buttons, surfaces, borders, selected states and urgency indicators with the corresponding Figma components. The five base colours do not replace the derived ramps or semantic tokens. Record any deliberate platform adaptation and its rationale.
 
