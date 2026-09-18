@@ -50,7 +50,15 @@ Typeface: **Inter**. Preserve the existing hierarchy from MS6; verify line wrapp
 | Label/S | 12 / 16 | Semibold |
 | Caption | 11 / 14 | Medium |
 
-These are Figma reference values in pixels. Native font integration and scaling: **PENDING evidence**.
+These are Figma reference values in pixels.
+
+**Native font integration and scaling:**
+
+| Platform | Evidence |
+|---|---|
+| iOS / Swift | Inter `.ttf` files registered via `UIAppFonts` in `Info.plist`:<br><img width="300" alt="Info.plist UIAppFonts" src="https://github.com/user-attachments/assets/69c0314b-697b-4bf6-8e64-5324acb2f4f5" /><br>Login screen — normal text size vs. Larger Accessibility text size:<br><img width="160" alt="Login normal text size" src="https://github.com/user-attachments/assets/aef31e50-7626-4c30-bba5-d6577f633719" /> <img width="160" alt="Login enlarged text size" src="https://github.com/user-attachments/assets/e7951b2e-40c3-43c2-8ee3-75867c19cbc2" /> |
+| Android / Kotlin | PENDING |
+
 
 ### 3.3 Icons, images and components
 
