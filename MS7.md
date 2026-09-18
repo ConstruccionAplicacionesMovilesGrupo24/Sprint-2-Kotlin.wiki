@@ -22,8 +22,6 @@ Use these references when implementing the native UI. Prototype screenshots must
 
 ### 3.1 Colour palette
 
-The following base values were read from the Figma Fundamentos frame. Apply the semantic tokens and component states from the design; do not replace the palette with platform-default colours.
-
 | Base colour | HEX | Role in Fundamentos | Native verification |
 |---|---|---|---|
 | CampusMeal Orange | `#E6791C` | Primary action and brand | <img width="260" alt="brand500 verification" src="https://github.com/user-attachments/assets/7bc0e48c-b105-4792-b19b-d7a538b0e5fa" /> |
