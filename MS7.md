@@ -110,4 +110,13 @@ Reference: [MS6 navigational patterns](https://github.com/ConstruccionAplicacion
 - Architectural pattern implemented per platform: **PENDING code evidence**
 - GitHub Projects, milestones, deadlines and peer-reviewed PRs: **PENDING links**
 
+## 7. Completion checklist
 
+- [ ] The team has completed the smart-feature and CAS value explanations.
+- [ ] The screen count and platform scope are confirmed.
+- [ ] Native screens apply the Figma colours, Inter typography, icons, imagery and navigation.
+- [ ] Every included screen has real native evidence and a responsible member.
+- [ ] Differences between design and implementation are documented.
+- [ ] Code, architecture and collaboration links are available.
+- [ ] All PENDING fields are resolved or replaced with an explicit, accurate limitation.
+- [ ] The wiki link is submitted in Bloque Neón before the deadline.
