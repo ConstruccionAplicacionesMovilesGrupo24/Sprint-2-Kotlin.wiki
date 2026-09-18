@@ -75,12 +75,10 @@ The rubric requires **2 × X views**, where X is the assessed group's size. Conf
 | 05 Home | Visual hierarchy, overview cards, actions and bottom navigation | PENDING screenshot + code link | PENDING screenshot + code link | PENDING |
 | 08 Configurar contexto / Set context | Form controls, budget/time inputs, selection states and primary action | PENDING screenshot + code link | PENDING screenshot + code link | PENDING |
 | 09 Restaurantes / Restaurants | Restaurant cards, cost/time information and navigation to detail | PENDING screenshot + code link | 
-<img width="1206" height="2622" alt="RestaurantsView" src="https://github.com/user-attachments/assets/23e0da30-cfd9-4534-a55f-69807dfdabf9" />
- | Swift -> Daniel |
+<img width="180" alt="RestaurantsView" src="https://github.com/user-attachments/assets/23e0da30-cfd9-4534-a55f-69807dfdabf9" /> | Swift -> Daniel |
 | 11 Comparación / Comparison | Cook / Walk / Order alternatives, icons and comparison hierarchy | PENDING screenshot + code link | PENDING screenshot + code link | PENDING |
 | 01 Login | Cook / Walk / Order alternatives, icons and comparison hierarchy | Sprint completition | 
-<img width="1206" height="2622" alt="LoginView" src="https://github.com/user-attachments/assets/c57bc4ad-12b1-4752-84f3-ef138f3266d7" />
- | Swift -> Daniel |
+<img width="180" alt="LoginView" src="https://github.com/user-attachments/assets/c57bc4ad-12b1-4752-84f3-ef138f3266d7" /> | Swift -> Daniel |
 
 Add rows for every additional view included in the agreed scope. This wiki belongs to the Kotlin repository; link the corresponding Swift wiki and code when available.
 
