@@ -1,7 +1,5 @@
 # MS7 — CampusMeal
 
-> **Working template — native evidence pending.** This page organizes the MS7 deliverable. Figma is the visual reference; it is not evidence that the native screens already match the design. Replace all PENDING fields with verified results before submission.
-
 ## 1. Value proposition extension
 
 Reference: [MS6 value proposition](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/wiki/MS6#value-proposition).
