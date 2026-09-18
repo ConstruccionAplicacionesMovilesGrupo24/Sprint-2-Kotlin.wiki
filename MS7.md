@@ -9,7 +9,7 @@ Reference: [MS6 value proposition](https://github.com/ConstruccionAplicacionesMo
 | Required explanation | Team response | Supporting screen / evidence |
 |---|---|---|
 | How do smart features generate value? | PENDING: explain how comparing Cook / Walk / Order helps students balance cost, time and ingredients close to expiration. Distinguish planned logic from implemented functionality. | PENDING |
-| How do context-aware (CAS) features generate value? | PENDING: explain how location, current time, available time, budget and preferences change the alternatives offered and benefit the user. | PENDING |
+| How do context-aware (CAS) features generate value? | PENDING: explain how location, current time, available time, budget and preferences change the alternatives offered and benefit the user. | <img width="180" alt="RestaurantsView" src="https://github.com/user-attachments/assets/bd70ddee-787f-4e23-b3cd-d83af4ec92f6" /><br>In the Restaurants view, walking time and total time are estimated using the user's current location — a direct example of context changing what's shown to the user. |
 
 ## 2. Authoritative design references
 
@@ -74,12 +74,9 @@ The rubric requires **2 × X views**, where X is the assessed group's size. Conf
 |---|---|---|---|---|
 | 05 Home | Visual hierarchy, overview cards, actions and bottom navigation | PENDING screenshot + code link | PENDING screenshot + code link | PENDING |
 | 08 Configurar contexto / Set context | Form controls, budget/time inputs, selection states and primary action | PENDING screenshot + code link | PENDING screenshot + code link | PENDING |
-| 09 Restaurantes / Restaurants | Restaurant cards, cost/time information and navigation to detail | PENDING screenshot + code link | 
-<img width="180" alt="RestaurantsView" src="https://github.com/user-attachments/assets/23e0da30-cfd9-4534-a55f-69807dfdabf9" /> | Swift -> Daniel |
+| 09 Restaurantes / Restaurants | Restaurant cards, cost/time information and navigation to detail | PENDING screenshot + code link | <img width="180" alt="RestaurantsView" src="https://github.com/user-attachments/assets/23e0da30-cfd9-4534-a55f-69807dfdabf9" /> | Swift -> Daniel |
 | 11 Comparación / Comparison | Cook / Walk / Order alternatives, icons and comparison hierarchy | PENDING screenshot + code link | PENDING screenshot + code link | PENDING |
-| 01 Login | Cook / Walk / Order alternatives, icons and comparison hierarchy | Sprint completition | 
-<img width="180" alt="LoginView" src="https://github.com/user-attachments/assets/c57bc4ad-12b1-4752-84f3-ef138f3266d7" /> | Swift -> Daniel |
-
+| 01 Login | Institutional email/password auth form, brand colours, typography | N/A | <img width="180" alt="LoginView" src="https://github.com/user-attachments/assets/c57bc4ad-12b1-4752-84f3-ef138f3266d7" /> | Swift -> Daniel |
 Add rows for every additional view included in the agreed scope. This wiki belongs to the Kotlin repository; link the corresponding Swift wiki and code when available.
 
 ### Evidence block — duplicate for each implemented screen
