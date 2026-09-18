@@ -64,8 +64,6 @@ These are Figma reference values in pixels. Native font integration and scaling:
 
 ## 4. Native screen evidence
 
-The rubric requires **2 × X views**, where X is the assessed group's size. Confirm how the requirement is counted across platform subgroups. The four rows below are an initial evidence template, not a declaration that the complete screen requirement is satisfied.
-
 | Figma reference | What to demonstrate | Android / Kotlin evidence | iOS / Swift evidence | Owner / issue |
 |---|---|---|---|---|
 | 05 Home | Visual hierarchy, overview cards, actions and bottom navigation | PENDING screenshot + code link | PENDING screenshot + code link | PENDING |
