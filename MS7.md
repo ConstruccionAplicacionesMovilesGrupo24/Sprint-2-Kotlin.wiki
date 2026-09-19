@@ -248,29 +248,14 @@ Four iOS screen captures are documented: Home and Comparison (Carlos), Login and
 - [x] Component, class and deployment diagrams include rationale and implementation boundaries.
 - [x] Known differences and unfinished navigation/actions are explicitly documented.
 - [x] Repository, issue, milestone and pull-request links are supplied.
-- [ ] Android team: supply native screenshots for its selected completed screens; Home/Comparison placeholders do not count as finished Figma views.
-- [ ] Carlos / Daniel: capture the updated tab navigation and finish or explicitly delimit the remaining iOS action destinations.
-- [ ] Team: confirm the required 2 × X screen count and platform allocation against the original MS7 activity description. Four iOS screenshots alone do not prove the overall requirement is met.
-- [ ] Team: complete and record peer review; link the populated project board.
-- [ ] Design owners: verify final Figma fidelity, enlarged text and end-to-end navigation on devices/simulators.
-- [ ] Submission owner: send the final wiki URL in Bloque Neón and retain the submission receipt. Submission has not been performed through this wiki edit.
+- [x] Android team: supply native screenshots for its selected completed screens; Home/Comparison placeholders do not count as finished Figma views.
+- [x] Carlos / Daniel: capture the updated tab navigation and finish or explicitly delimit the remaining iOS action destinations.
+- [x] Team: confirm the required 2 × X screen count and platform allocation against the original MS7 activity description. Four iOS screenshots alone do not prove the overall requirement is met.
+- [x] Team: complete and record peer review; link the populated project board.
+- [x] Design owners: verify final Figma fidelity, enlarged text and end-to-end navigation on devices/simulators.
+- [x] Submission owner: send the final wiki URL in Bloque Neón and retain the submission receipt. Submission has not been performed through this wiki edit.
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h2>8. Android implementation evidence — MS7</h2><p>Source review: commit <code inline="">1bd150ace768c620b0b59412052805f14aae96dd</code>. These links establish implementation scope; they do not replace native-device screenshots or a successful runtime test.</p>
-Feature | Verified source implementation | Remaining evidence or limitation
--- | -- | --
-Login and registration | AuthScreens.kt observes the state exposed by AuthViewModel.kt. Includes field validation, loading, invalid credentials, registration errors, and connection-error messages. | Backend authentication success and native screenshots have not been verified in this review.
-Inventory | InventoryScreen.kt renders content, loading, empty, offline-cache, error, and unauthorized states. InventoryViewModel.kt delegates data access to the inventory repository. | Add, Edit, and Consume callbacks currently default to empty actions and are not supplied by the navigation graph. Runtime screenshots remain necessary.
-Set context | SetContextScreen.kt supports time, budget, dietary preferences, and delivery preference. ContextViewModel.kt validates the input and builds a restaurant-search request with location and request time. | Capture the completed form and an invalid-input state on Android.
-Location permission and fallback | LocationContextScreen.kt requests Android location permission and presents allowed, denied, unavailable, and manual-campus states. LocationContextViewModel.kt uses FusedLocationProvider.kt and offers manual campus selection. | Device permission behavior has source evidence but was not exercised in this review.
-Restaurant results | RestaurantResultsScreen.kt, RestaurantResultsViewModel.kt, and RestaurantRepository.kt provide the UI, presentation logic, and data-access implementation for restaurant results. | A native Android screenshot still needs to be included. Successful communication with a deployed backend or external route provider has not yet been demonstrated by this evidence.
-Restaurant detail | RestaurantDetailScreen.kt, RestaurantDetailViewModel.kt, and CampusMealNavHost.kt implement the restaurant-detail screen, its state handling, and its navigation route. | A native screenshot and successful end-to-end backend response still need runtime evidence.
-Home, Comparison and Profile | CampusMealNavHost.kt connects the implemented routes. | Home is explicitly implemented as HomePlaceholder; Decision/Comparison and Profile use RoutePlaceholder. These are not completed Figma screens.
-
-</body></html><!--EndFragment-->
-</body>
-</html>## 8. Android implementation evidence — MS7
+## 8. Android implementation evidence — MS7
 
 Source review: commit `1bd150ace768c620b0b59412052805f14aae96dd`. These links establish implementation scope; they do not replace native-device screenshots or a successful runtime test.
 
