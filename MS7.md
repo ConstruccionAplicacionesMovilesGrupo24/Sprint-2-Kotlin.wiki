@@ -73,9 +73,7 @@ These are Figma reference values in pixels.
 | Platform | Typeface / icon set | Licence |
 |---|---|---|
 | iOS / Swift | Inter + SF Symbols<br>See 3.2. SF Symbols are the native iOS adaptation of the reference icons. | Inter: SIL Open Font License. SF Symbols: Apple System Icon License, restricted to permitted Apple-platform use.<br><img width="200" alt="SF Symbols usage" src="https://github.com/user-attachments/assets/6154fbc9-9e7c-456e-88d5-3fb5d9572f2d" /> |
-| Android / Kotlin | Inter; custom Canvas/text marks in the reviewed screens. Imported Material Symbols are not established by this review. | [Bundled Inter SIL Open Font License](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/licenses/Inter-OFL.txt). 
-<img width="282" height="621" alt="image" src="https://github.com/user-attachments/assets/b4c65a06-0667-4b76-9898-9dc582345ed9" />
- |
+| Android / Kotlin | Inter; custom Canvas/text marks in the reviewed screens. Imported Material Symbols are not established by this review. | [Bundled Inter SIL Open Font License](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/licenses/Inter-OFL.txt) <img width="282" height="621" alt="image" src="https://github.com/user-attachments/assets/232438e3-5ff8-4c6d-957c-97affbb23f41" /> |
 
 
 ## 4. Native screen evidence
