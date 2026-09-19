@@ -161,13 +161,14 @@ Reference: [MS6 navigational patterns](https://github.com/ConstruccionAplicacion
 
 ### 6.1 Pattern and source mapping
 
+**iOS — current published prototype and target pattern.** RootView owns demo login state, MainTabView owns tab composition, feature views display local sample data, and ComparisonView includes its local Recommender. This revision is a SwiftUI prototype with local state; a complete ViewModel layer is not yet present. **MVVM is the target architecture**, with shared context/inventory state and recommendation calculation separated from the views. The local refactor must be validated and published before it is counted as implemented.
+
 **Android — implemented MVVM with repositories.** Compose screens forward actions to ViewModels, which expose StateFlow and depend on repository interfaces. AppContainer supplies dependencies and centralizes the construction of networking, persistence, session, location and feature repositories. The presentation layer remains independent from the concrete data sources, while repositories coordinate access to Retrofit/OkHttp services, Room, DataStore and other local mechanisms.
 
 Authentication follows the same separation: AuthRepository manages login, registration, logout and token refresh, while session tokens are persisted through KeystoreSessionStorage, where AES-GCM encryption is backed by Android Keystore. Protected requests can recover from an expired access token through SessionRefreshInterceptor, which performs one coordinated refresh and retries the original request once.
 
 Restaurant discovery also follows this pattern: RestaurantResultsViewModel and RestaurantDetailViewModel depend on RestaurantRepository, while NetworkRestaurantRepository communicates with the backend, caches successful search results and exposes network, cached and error outcomes without coupling the UI to transport details.
 
-**iOS — current published prototype and target pattern.** RootView owns demo login state, MainTabView owns tab composition, feature views display local sample data, and ComparisonView includes its local Recommender. This revision is a SwiftUI prototype with local state; a complete ViewModel layer is not yet present. **MVVM is the target architecture**, with shared context/inventory state and recommendation calculation separated from the views. The local refactor must be validated and published before it is counted as implemented.
 
 ### 6.2.1 Component diagram — published iOS prototype
 
@@ -205,7 +206,7 @@ Restaurant discovery also follows this pattern: RestaurantResultsViewModel and R
 
 <img width="411" height="99" alt="image" src="https://github.com/user-attachments/assets/e0d306c1-911d-4fa9-a952-0a403c73c7f5" />
 
-**Rationale:** the iOS demo currently runs locally. The shared API/database/provider design is the Sprint 2 target; no deployed hostname, working iOS backend integration or production authentication is asserted. Android includes API and Room repository code, but a successful server deployment was not verified in this review.
+**Rationale:** this deployment diagram distinguishes the current prototype from the target Sprint 2 architecture. The currently verified mobile prototypes run as client applications, while the shared backend, database and external providers represent the intended integrated system design. For Android, the codebase already includes API, repository, authentication and local persistence layers, showing preparation for backend connectivity and offline support. However, this diagram should not be interpreted as proof of a production deployment, a public hostname, or fully validated end-to-end integration for every component. Its purpose is to clarify how the published native prototypes fit into the planned multi-tier CampusMeal system and to make explicit which parts are already evidenced in code and which remain architectural targets.
 
 ### 6.5 Collaboration links and responsibilities
 
