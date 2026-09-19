@@ -167,81 +167,19 @@ Reference: [MS6 navigational patterns](https://github.com/ConstruccionAplicacion
 
 ### 6.2 Component diagram — published iOS prototype
 
-```mermaid
-flowchart TD
-  Root[RootView: demo login state] --> Login[LoginView]
-  Root --> Tabs[MainTabView]
-  Tabs --> Home[HomeView]
-  Tabs --> Inventory[Inventory placeholder]
-  Tabs --> Compare[ComparisonView]
-  Tabs --> Profile[Profile placeholder]
-  Home --> Restaurants[RestaurantsView]
-  Home --> Compare
-  Restaurants --> Compare
-  Compare --> Scoring[Local Recommender]
-  Scoring --> Samples[Mock options and inventory]
-  Home --> Tokens[Shared colors and Inter typography]
-  Restaurants --> Tokens
-  Compare --> Tokens
-```
+<img width="1000" alt="iOS component diagram" src="https://raw.githubusercontent.com/wiki/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/images/ms7-ios-components.png" />
 
 **Rationale:** this diagram separates navigation, screens, styling and local calculation without inventing a backend connection. It also exposes the remaining coupling: comparison state and scoring definitions are still colocated with the feature view.
 
 ### 6.3 Class diagram — published comparison model
 
-```mermaid
-classDiagram
-  class MealOption {
-    id
-    title
-    mode
-    price
-    minutes
-    ingredientTags
-  }
-  class InventoryItem {
-    id
-    name
-    daysUntilExpiration
-  }
-  class MealMode {
-    cook
-    walk
-    order
-  }
-  class Recommender {
-    score(option, budget, availableMinutes, inventory)
-  }
-  class ComparisonView
-  ComparisonView ..> MealOption : presents
-  ComparisonView ..> Recommender : ranks
-  Recommender ..> InventoryItem : expiration bonus
-  Recommender ..> MealOption : scores
-  MealOption --> MealMode
-```
+<img width="1000" alt="Comparison class diagram" src="https://raw.githubusercontent.com/wiki/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/images/ms7-comparison-classes.png" />
 
 **Rationale:** options retain cost, duration and cooking ingredients; inventory items supply expiration information to the heuristic. These are local demo types, not database tables. A future ViewModel should own the shared context and derived presentation data.
 
 ### 6.4 Deployment diagram — current demo versus planned system
 
-```mermaid
-flowchart LR
-  subgraph IOS[Current iPhone or iOS Simulator]
-    App[CampusMeal SwiftUI app]
-    Memory[In-memory demo session]
-    Data[Bundled sample data]
-    App --> Memory
-    App --> Data
-  end
-  subgraph Planned[Planned shared server deployment]
-    API[NestJS REST API]
-    DB[(PostgreSQL)]
-    Providers[Restaurant and routing providers]
-    API --> DB
-    API --> Providers
-  end
-  App -. Planned HTTPS integration .-> API
-```
+<img width="1000" alt="Current and planned deployment" src="https://raw.githubusercontent.com/wiki/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/images/ms7-deployment.png" />
 
 **Rationale:** the iOS demo currently runs locally. The shared API/database/provider design is the Sprint 2 target; no deployed hostname, working iOS backend integration or production authentication is asserted. Android includes API and Room repository code, but a successful server deployment was not verified in this review.
 
@@ -296,16 +234,7 @@ The implemented Android presentation pattern is **Model–View–ViewModel (MVVM
 
 Concrete example: `InventoryScreen → InventoryViewModel → InventoryRepository → OfflineFirstInventoryRepository`. The screen observes state; the ViewModel decides which loading/content/error state to expose; the repository manages API and cache access. This separation keeps rendering independent of transport and storage details.
 
-```mermaid
-flowchart LR
-  View["Compose screen"] -->|"User action"| VM["ViewModel"]
-  VM -->|"StateFlow UI state"| View
-  VM --> Repo["Repository interface"]
-  Repo --> API["Retrofit API implementation"]
-  Repo --> Cache["Room cache where applicable"]
-  Container["AppContainer"] -.-> VM
-  Container -.-> Repo
-```
+<img width="1000" alt="Android MVVM architecture" src="https://raw.githubusercontent.com/wiki/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/images/ms7-android-mvvm.png" />
 
 This is an evidence-based pattern diagram, not a claim that every planned feature is complete. In particular, [CompareMealOptionsUseCase.kt](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/app/src/main/java/com/campusmeal/android/feature/decision/domain/CompareMealOptionsUseCase.kt) and its repository exist, but the comparison route still renders a placeholder. The default analytics tracker is a no-op and session storage is in memory.
 
