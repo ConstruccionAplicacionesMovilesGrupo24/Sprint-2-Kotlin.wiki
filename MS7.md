@@ -68,7 +68,13 @@ These are Figma reference values in pixels.
 - Preserve the design's illustrative artwork. Any new photographs need an appropriate licence and source; missing photographs should have the specified neutral fallback.
 - Keep price, time and distance outside imagery. Explain status through text and symbols as well as colour.
 
-**Native assets, licences and component screenshots:** PENDING.
+**Native assets, licences and component screenshots:**
+
+| Platform | Typeface / icon set | Licence |
+|---|---|---|
+| iOS / Swift | Inter + SF Symbols<br>See 3.2 | Apple System Icon License, platform-restricted to Apple devices<br><img width="200" alt="SF Symbols usage" src="https://github.com/user-attachments/assets/6154fbc9-9e7c-456e-88d5-3fb5d9572f2d" /> |
+| Android / Kotlin | PENDING | PENDING |
+
 
 ## 4. Native screen evidence
 
@@ -76,9 +82,9 @@ These are Figma reference values in pixels.
 |---|---|---|---|---|
 | 05 Home | Visual hierarchy, overview cards, actions and bottom navigation | PENDING screenshot + code link | PENDING screenshot + code link | PENDING |
 | 08 Configurar contexto / Set context | Form controls, budget/time inputs, selection states and primary action | PENDING screenshot + code link | PENDING screenshot + code link | PENDING |
-| 09 Restaurantes / Restaurants | Restaurant cards, cost/time information and navigation to detail | PENDING screenshot + code link | <img width="180" alt="RestaurantsView" src="https://github.com/user-attachments/assets/23e0da30-cfd9-4534-a55f-69807dfdabf9" /> | Swift -> Daniel |
+| 09 Restaurantes / Restaurants | Restaurant cards, cost/time information and navigation to detail | PENDING screenshot + code link | <img width="180" alt="RestaurantsView" src="https://github.com/user-attachments/assets/23e0da30-cfd9-4534-a55f-69807dfdabf9" /> | Swift -> Daniel, commit [`e9cb802`](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/commit/e9cb802) |
 | 11 Comparación / Comparison | Cook / Walk / Order alternatives, icons and comparison hierarchy | PENDING screenshot + code link | PENDING screenshot + code link | PENDING |
-| 01 Login | Institutional email/password auth form, brand colours, typography | N/A | <img width="180" alt="LoginView" src="https://github.com/user-attachments/assets/c57bc4ad-12b1-4752-84f3-ef138f3266d7" /> | Swift -> Daniel |
+| 01 Login | Institutional email/password auth form, brand colours, typography | N/A | <img width="180" alt="LoginView" src="https://github.com/user-attachments/assets/c57bc4ad-12b1-4752-84f3-ef138f3266d7" /> | Swift -> Daniel, commit [`e9cb802`](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/commit/e9cb802) |
 Add rows for every additional view included in the agreed scope. This wiki belongs to the Kotlin repository; link the corresponding Swift wiki and code when available.
 
 ### Evidence block — duplicate for each implemented screen
@@ -93,6 +99,31 @@ Add rows for every additional view included in the agreed scope. This wiki belon
 - **States demonstrated:** PENDING — distinguish implemented states from mock data or planned states
 - **Differences from Figma and rationale:** PENDING
 - **Issue / PR / commit:** PENDING
+
+### Evidence block — 01 Login
+
+- **Screen name / Figma frame:** 01 Login
+- **Purpose:** Institutional authentication entry point
+- **Platform and responsible member:** iOS / Swift — Daniel Vargas
+- **Figma reference image:** attach `Figma mockups/01 Login.png`
+- **Native screenshot:** PENDING — attach real screenshot
+- **Applied UI/UX:** `CampusMealColors.brand500` (button), `.neutral50` (background), `CampusMealTypography.headingXL/bodyM/labelM`, Inter font
+- **Navigation:** entry point of the app; "Log in" button currently a mock action (no real navigation yet — pending Sprint 2)
+- **States demonstrated:** static form with mock placeholder text; no validation/error states implemented yet
+- **Issue / PR / commit:** `e9cb802` — "Update desing with fonts and typography"
+
+### Evidence block — 09 Restaurantes
+
+- **Screen name / Figma frame:** 09 Restaurantes / Nearby restaurants
+- **Purpose:** Browse nearby restaurants ranked by fit (time, budget, preferences)
+- **Platform and responsible member:** iOS / Swift — Daniel Vargas
+- **Figma reference image:** attach `Figma mockups/09 Restaurantes.png`
+- **Native screenshot:** PENDING — attach real screenshot
+- **Applied UI/UX:** filter summary bar (`brand100`), status pills (`positive100`/`neutral100`), stat chips (`sand100`), recommendation box (`accent50`), Inter typography throughout
+- **Navigation:** back chevron (not yet wired), "View details" button (not yet wired — pending restaurant detail screen / BQ work in Sprint 2)
+- **States demonstrated:** open now / opens at [time] status states with mock data; no empty/loading/error states yet
+- **Differences from Figma and rationale:** SF Symbols instead of Material Symbols icons (see section 3.3)
+- **Issue / PR / commit:** `e9cb802` — "Update desing with fonts and typography"
 
 ## 5. Navigation fidelity
 
@@ -109,7 +140,7 @@ Reference: [MS6 navigational patterns](https://github.com/ConstruccionAplicacion
 
 - [Existing Sprint 2 architecture documentation](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/wiki/SPRINT-2)
 - [Kotlin issues](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/issues)
-- Swift repository and wiki: **PENDING**
+- Swift repository: [`Sprint-2-Swift`](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift) [Swift issues](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/issues)
 - Components, deployment and class diagrams with rationale: **PENDING verification / links**
 - Architectural pattern implemented per platform: **PENDING code evidence**
 - GitHub Projects, milestones, deadlines and peer-reviewed PRs: **PENDING links**
