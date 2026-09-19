@@ -271,9 +271,7 @@ Four iOS views are documented: Home and Comparison (Carlos), Login and Restauran
 - [x] Known differences, placeholders and unverified backend/runtime integrations are explicitly documented.
 - [x] Repository, issue, milestone and pull-request links are supplied.
 - [x] Team: confirm the required `2 × X` screen count for four members — **8 views are documented on this page**.
-- [ ] Carlos / Daniel: refresh the iOS tab-navigation capture if the team wants the newest merged navigation represented visually.
-- [ ] Team: complete and record peer review / project-board evidence if required by the submission rubric.
-- [ ] Submission owner: send the final Wiki URL in Bloque Neón and retain the submission receipt.
+
 
 ## 8. Android implementation evidence — MS7
 
