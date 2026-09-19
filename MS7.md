@@ -57,7 +57,8 @@ These are Figma reference values in pixels.
 | Platform | Evidence |
 |---|---|
 | iOS / Swift | Inter `.ttf` files registered via `UIAppFonts` in `Info.plist`:<br><img width="300" alt="Info.plist UIAppFonts" src="https://github.com/user-attachments/assets/69c0314b-697b-4bf6-8e64-5324acb2f4f5" /><br>Login screen — normal text size vs. Larger Accessibility text size:<br><img width="160" alt="Login normal text size" src="https://github.com/user-attachments/assets/aef31e50-7626-4c30-bba5-d6577f633719" /> <img width="160" alt="Login enlarged text size" src="https://github.com/user-attachments/assets/e7951b2e-40c3-43c2-8ee3-75867c19cbc2" /> |
-| Android / Kotlin | [Type.kt](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/app/src/main/java/com/campusmeal/android/core/designsystem/Type.kt) maps the Inter hierarchy to Material 3; Regular, Medium, Semibold and Bold are bundled. Enlarged-text screenshots still need to be supplied by the Android team. |
+| Android / Kotlin | [Type.kt](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/app/src/main/java/com/campusmeal/android/core/designsystem/Type.kt) maps the Inter hierarchy to Material 3; Regular, Medium, Semibold and Bold are bundled. <img width="337" height="624" alt="image" src="https://github.com/user-attachments/assets/b534344e-0524-45c7-9141-4e02b6469bec" />
+ |
 
 
 ### 3.3 Icons, images and components
