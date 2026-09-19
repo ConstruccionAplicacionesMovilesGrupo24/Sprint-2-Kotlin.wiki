@@ -57,7 +57,7 @@ These are Figma reference values in pixels.
 | Platform | Evidence |
 |---|---|
 | iOS / Swift | Inter `.ttf` files registered via `UIAppFonts` in `Info.plist`:<br><img width="300" alt="Info.plist UIAppFonts" src="https://github.com/user-attachments/assets/69c0314b-697b-4bf6-8e64-5324acb2f4f5" /><br>Login screen — normal text size vs. Larger Accessibility text size:<br><img width="160" alt="Login normal text size" src="https://github.com/user-attachments/assets/aef31e50-7626-4c30-bba5-d6577f633719" /> <img width="160" alt="Login enlarged text size" src="https://github.com/user-attachments/assets/e7951b2e-40c3-43c2-8ee3-75867c19cbc2" /> |
-| Android / Kotlin | Evidence not yet provided on this page |
+| Android / Kotlin | [Type.kt](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/app/src/main/java/com/campusmeal/android/core/designsystem/Type.kt) maps the Inter hierarchy to Material 3; Regular, Medium, Semibold and Bold are bundled. Enlarged-text screenshots still need to be supplied by the Android team. |
 
 
 ### 3.3 Icons, images and components
@@ -73,18 +73,20 @@ These are Figma reference values in pixels.
 | Platform | Typeface / icon set | Licence |
 |---|---|---|
 | iOS / Swift | Inter + SF Symbols<br>See 3.2. SF Symbols are the native iOS adaptation of the reference icons. | Inter: SIL Open Font License. SF Symbols: Apple System Icon License, restricted to permitted Apple-platform use.<br><img width="200" alt="SF Symbols usage" src="https://github.com/user-attachments/assets/6154fbc9-9e7c-456e-88d5-3fb5d9572f2d" /> |
-| Android / Kotlin | Evidence not yet provided on this page | To be documented by the Kotlin team |
+| Android / Kotlin | Inter; custom Canvas/text marks in the reviewed screens. Imported Material Symbols are not established by this review. | [Bundled Inter SIL Open Font License](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/licenses/Inter-OFL.txt). Native screenshots remain to be supplied. |
 
 
 ## 4. Native screen evidence
 
+**Source baseline:** Swift `develop` at `0f43dd5` (including Daniel’s PR #14); Android `main` at `9fc59468`. Local uncommitted work is not counted as published delivery evidence. The screenshots below document the earlier iOS screen version.
+
 | Figma reference | What to demonstrate | Android / Kotlin evidence | iOS / Swift evidence | Owner / issue |
 |---|---|---|---|---|
-| 05 Home | Context summary, expiring ingredients and entry to Comparison / Restaurants; bottom tabs are not implemented | Not yet documented | [Native screenshot](https://github.com/user-attachments/assets/49686a6d-a308-48a4-9439-6711bd60b34a) · [Swift code](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/blob/main/iOS/Feature/Home/HomeView.swift) | Carlos Poveda · [f5689dd](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/commit/f5689dd) |
-| 08 Configurar contexto / Set context | Form controls, budget/time inputs, selection states and primary action | Not yet documented | Not implemented in the reviewed Swift version | Owner / scope to confirm |
-| 09 Restaurantes / Restaurants | Restaurant cards, cost/time information and navigation to detail | Not yet documented | <img width="180" alt="RestaurantsView" src="https://github.com/user-attachments/assets/23e0da30-cfd9-4534-a55f-69807dfdabf9" /> | Swift -> Daniel, commit [`e9cb802`](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/commit/e9cb802) |
-| 11 Comparación / Comparison | Cook / Walk / Order alternatives, scores, cost/time and recommendation rationale | Not yet documented | [Native screenshot](https://github.com/user-attachments/assets/40303187-a672-482e-b298-9d8fb0816fa6) · [Swift code](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/blob/main/iOS/Feature/Decision/ComparisonView.swift) | Carlos Poveda · [486cf44](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/commit/486cf44) |
-| 01 Login | Institutional email/password auth form, brand colours, typography | N/A | <img width="180" alt="LoginView" src="https://github.com/user-attachments/assets/c57bc4ad-12b1-4752-84f3-ef138f3266d7" /> | Swift -> Daniel, commit [`e9cb802`](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/commit/e9cb802) |
+| 05 Home | Context summary, expiring ingredients and entry to Comparison / Restaurants | Home remains a placeholder in the reviewed Android navigation graph | [Native screenshot](https://github.com/user-attachments/assets/49686a6d-a308-48a4-9439-6711bd60b34a) · [Swift code](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/blob/main/iOS/Feature/Home/HomeView.swift) | Carlos Poveda · [f5689dd](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/commit/f5689dd) |
+| 08 Configurar contexto / Set context | Form controls, budget/time inputs, selection states and primary action | [SetContextScreen.kt](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/app/src/main/java/com/campusmeal/android/feature/context/SetContextScreen.kt); screenshot not yet supplied | Not present in the reviewed published Swift revision | Android team; Swift scope to agree |
+| 09 Restaurantes / Restaurants | Restaurant cards, cost/time information and navigation to detail | [Prototype results](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/app/src/main/java/com/campusmeal/android/feature/context/RestaurantResultsPrototypeScreen.kt), with static restaurant data; screenshot not yet supplied | <img width="180" alt="RestaurantsView" src="https://github.com/user-attachments/assets/23e0da30-cfd9-4534-a55f-69807dfdabf9" /> | Swift -> Daniel, commit [`e9cb802`](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/commit/e9cb802) |
+| 11 Comparación / Comparison | Cook / Walk / Order alternatives, scores, cost/time and recommendation rationale | Decision route remains a placeholder; domain comparison code exists | [Native screenshot](https://github.com/user-attachments/assets/40303187-a672-482e-b298-9d8fb0816fa6) · [Swift code](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/blob/main/iOS/Feature/Decision/ComparisonView.swift) | Carlos Poveda · [486cf44](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/commit/486cf44) |
+| 01 Login | Institutional email/password auth form, brand colours, typography | [AuthScreens.kt](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/app/src/main/java/com/campusmeal/android/feature/auth/AuthScreens.kt); native screenshot not yet supplied | <img width="180" alt="LoginView" src="https://github.com/user-attachments/assets/c57bc4ad-12b1-4752-84f3-ef138f3266d7" /> | Swift -> Daniel, commit [`e9cb802`](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/commit/e9cb802) |
 
 The table includes reference screens and submitted evidence. Set context remains an unimplemented Swift reference screen, not a completed deliverable. Confirm the final screen count against the MS7 activity requirements. This page collects both platform references; Swift implementation links point to the team Swift repository.
 
@@ -100,7 +102,7 @@ The table includes reference screens and submitted evidence. Set context remains
 - **Applied UI/UX:** Inter hierarchy; light-gray background; white rounded cards; orange primary action and outlined secondary actions; urgency badges with labels and symbols as well as colour.
 - **Evidence shown:** Sample campus Uniandes, 45 available minutes and COP 20,000; whole milk due today and tomatoes due in two days. The screen explicitly labels itself as a visual prototype with sample data.
 - **Navigation implemented in code:** Login → Home; “Compare my options” → Comparison; “Restaurants” → Restaurants. “Change” and “View inventory” are visual placeholders.
-- **Differences / remaining work:** The bottom tab bar from the design is absent. The greeting uses a larger text style than the reference. Editable context, inventory navigation and non-success states remain to be implemented; exact visual parity is not claimed.
+- **Differences / remaining work:** The supplied screenshot predates the bottom tab bar added by Daniel in [PR #14](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/pull/14), merged into `develop`. A refreshed screenshot is still needed. The greeting uses a larger text style than the reference. Editable context, inventory navigation and non-success states remain to be implemented; exact visual parity is not claimed.
 - **Code:** [HomeView.swift](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/blob/main/iOS/Feature/Home/HomeView.swift); [Home implementation](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/commit/f5689dd); [Login-to-Home navigation](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/commit/2324d71).
 
 ### Evidence — 11 Comparison
@@ -139,7 +141,7 @@ The table includes reference screens and submitted evidence. Set context remains
 - **Figma reference:** 09 Restaurantes in the CampusMealUI design linked in section 2.
 - **Native screenshot:** [Restaurants — native iOS](https://github.com/user-attachments/assets/23e0da30-cfd9-4534-a55f-69807dfdabf9), also displayed in the table above.
 - **Applied UI/UX:** filter summary bar (`brand100`), status pills (`positive100`/`neutral100`), stat chips (`sand100`), recommendation box (`accent50`), Inter typography throughout
-- **Navigation:** back chevron (not yet wired), "View details" button (not yet wired — pending restaurant detail screen / BQ work in Sprint 2)
+- **Navigation:** [PR #14](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/pull/14) wires the back action and sends “View details” directly to Comparison. This is a prototype shortcut; a dedicated restaurant-detail screen is not present in that published revision.
 - **States demonstrated:** open now / opens at [time] status states with mock data; no empty/loading/error states yet
 - **Differences from Figma and rationale:** SF Symbols instead of Material Symbols icons (see section 3.3)
 - **Issue / PR / commit:** `e9cb802` — "Update desing with fonts and typography"
@@ -150,29 +152,170 @@ Reference: [MS6 navigational patterns](https://github.com/ConstruccionAplicacion
 
 | Pattern in the reference | Verification in the native prototype |
 |---|---|
-| Home / Inventory / Decide / Profile as peer tab destinations | Not implemented in the reviewed Swift version: Home / Inventory / Decide / Profile tabs are absent. |
+| Home / Inventory / Decide / Profile as peer tab destinations | Implemented by Daniel in [MainTabView.swift](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/blob/0f43dd5494bc2a424725e58cf034dfc1cbf554e7/iOS/Navigation/MainTabView.swift), merged in PR #14. Inventory and Profile are placeholders in that published revision. Supplied screenshots predate this change. |
 | Forward navigation and back within a flow | Implemented in Swift code: Login → Home → Comparison or Restaurants; Comparison includes a back action. Static screenshots do not verify all interactions. |
 | Context → location permission → restaurants → detail → comparison | Partial Swift flow: Home links to Restaurants and Comparison. Context editing, location permission flow, restaurant details and recipe/selection destinations are not implemented. |
 | Loading, no results, denied location, offline and session-expired states | Not demonstrated by the supplied evidence; the current Swift views present sample-data states. |
 
-## 6. Related architecture and repository work
+## 6. Architecture and repository evidence
 
-- [Existing Sprint 2 architecture documentation](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/wiki/SPRINT-2)
-- [Kotlin issues](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/issues)
-- Swift repository: [`Sprint-2-Swift`](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift) [Swift issues](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/issues)
-- Components, deployment and class diagrams with rationale: **PENDING verification / links**
-- Architectural pattern: **Still requires documentation and code mapping for each platform.** The reviewed Swift code uses SwiftUI views, a RootView for navigation/state, shared design tokens and a local comparison heuristic. This alone does not establish a completed MVC or MVVM implementation.
-- GitHub Projects, milestones, deadlines and peer-reviewed PRs: **PENDING links**
+### 6.1 Pattern and source mapping
 
-## 7. Completion checklist
+**Android — implemented MVVM with repositories.** Compose screens forward actions to ViewModels, which expose StateFlow and depend on repositories. AppContainer supplies dependencies. The detailed source mapping is in section 8.
 
-**Evidence update:** Four iOS screens are documented: Home and Comparison (Carlos), Login and Restaurants (Daniel). The reviewed team Swift project compiled successfully for the iOS Simulator on September 18, 2026. The supplied screenshots provide visual evidence; they do not establish that all interactions work. Android evidence, the final screen count and architecture/collaboration requirements still need team verification.
+**iOS — current published prototype and target pattern.** RootView owns demo login state, MainTabView owns tab composition, feature views display local sample data, and ComparisonView includes its local Recommender. This revision is a SwiftUI prototype with local state; a complete ViewModel layer is not yet present. **MVVM is the target architecture**, with shared context/inventory state and recommendation calculation separated from the views. The local refactor must be validated and published before it is counted as implemented.
 
-- [x] Smart-feature and CAS value explanations distinguish implemented demo behaviour from planned integrations.
-- [ ] The screen count and platform scope are confirmed.
-- [ ] Native screens apply the Figma colours, Inter typography, icons, imagery and navigation.
-- [ ] Every included screen has real native evidence and a responsible member.
-- [x] Known Swift differences and unfinished actions are documented for Home and Comparison.
-- [ ] Code, architecture and collaboration links are available.
-- [ ] All PENDING fields are resolved or replaced with an explicit, accurate limitation.
-- [ ] The wiki link is submitted in Bloque Neón before the deadline.
+### 6.2 Component diagram — published iOS prototype
+
+```mermaid
+flowchart TD
+  Root[RootView: demo login state] --> Login[LoginView]
+  Root --> Tabs[MainTabView]
+  Tabs --> Home[HomeView]
+  Tabs --> Inventory[Inventory placeholder]
+  Tabs --> Compare[ComparisonView]
+  Tabs --> Profile[Profile placeholder]
+  Home --> Restaurants[RestaurantsView]
+  Home --> Compare
+  Restaurants --> Compare
+  Compare --> Scoring[Local Recommender]
+  Scoring --> Samples[Mock options and inventory]
+  Home --> Tokens[Shared colors and Inter typography]
+  Restaurants --> Tokens
+  Compare --> Tokens
+```
+
+**Rationale:** this diagram separates navigation, screens, styling and local calculation without inventing a backend connection. It also exposes the remaining coupling: comparison state and scoring definitions are still colocated with the feature view.
+
+### 6.3 Class diagram — published comparison model
+
+```mermaid
+classDiagram
+  class MealOption {
+    id
+    title
+    mode
+    price
+    minutes
+    ingredientTags
+  }
+  class InventoryItem {
+    id
+    name
+    daysUntilExpiration
+  }
+  class MealMode {
+    cook
+    walk
+    order
+  }
+  class Recommender {
+    score(option, budget, availableMinutes, inventory)
+  }
+  class ComparisonView
+  ComparisonView ..> MealOption : presents
+  ComparisonView ..> Recommender : ranks
+  Recommender ..> InventoryItem : expiration bonus
+  Recommender ..> MealOption : scores
+  MealOption --> MealMode
+```
+
+**Rationale:** options retain cost, duration and cooking ingredients; inventory items supply expiration information to the heuristic. These are local demo types, not database tables. A future ViewModel should own the shared context and derived presentation data.
+
+### 6.4 Deployment diagram — current demo versus planned system
+
+```mermaid
+flowchart LR
+  subgraph IOS[Current iPhone or iOS Simulator]
+    App[CampusMeal SwiftUI app]
+    Memory[In-memory demo session]
+    Data[Bundled sample data]
+    App --> Memory
+    App --> Data
+  end
+  subgraph Planned[Planned shared server deployment]
+    API[NestJS REST API]
+    DB[(PostgreSQL)]
+    Providers[Restaurant and routing providers]
+    API --> DB
+    API --> Providers
+  end
+  App -. Planned HTTPS integration .-> API
+```
+
+**Rationale:** the iOS demo currently runs locally. The shared API/database/provider design is the Sprint 2 target; no deployed hostname, working iOS backend integration or production authentication is asserted. Android includes API and Room repository code, but a successful server deployment was not verified in this review.
+
+### 6.5 Collaboration links and responsibilities
+
+| Work | Evidence | Status / next owner |
+|---|---|---|
+| Home / Comparison — Carlos | [Issue #8](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/issues/8), [Issue #9](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/issues/9), [PR #12](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/pull/12) | Original screens have code and screenshots on this page |
+| Login / Restaurants / tabs — Daniel | [Issue #3](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/issues/3), [Issue #4](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/issues/4), [Issue #13](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/issues/13), [PR #14](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/pull/14) | Tabs merged to develop; refresh native evidence |
+| Wiki work | [Issue #7](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/issues/7), [Issue #10](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/issues/10) | Documentation updated; partner checks final evidence |
+| Swift milestone | [MS7 milestone](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/milestone/1) | GitHub due date: September 19, 2026. This does not replace the course submission cutoff |
+| Swift project board | [Repository Projects](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/projects) | No specific populated board verified; Carlos and Daniel should link the board used by the team |
+| Android backlog | [Kotlin issues](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/issues), [Kotlin Projects](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/projects) | JP / Natalia maintain Android evidence and task ownership |
+| Shared system design | [Sprint 2 architecture](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/wiki/SPRINT-2) | Design reference; distinguish proposed services from implemented code |
+| Peer review | [PR #14](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Swift/pull/14) | Merged, but no submitted review appeared in the reviews endpoint when checked. Do not treat merge status as proof of peer review |
+
+The suggested final review is Carlos checking Daniel’s screens/navigation and Daniel checking Carlos’s screens and documentation. This is a proposed review split, not a claim that either review has happened.
+
+## 7. Delivery status and remaining actions
+
+Four iOS screen captures are documented: Home and Comparison (Carlos), Login and Restaurants (Daniel). Daniel’s newer tab-navigation code is also linked. The earlier iOS baseline compiled for the simulator; the new local refactor is not included in that verification claim. Android has source evidence for its implemented screens, but native screenshots are still needed.
+
+- [x] Smart-feature and CAS value explanations distinguish sample behaviour from planned integrations.
+- [x] Four supplied iOS screenshots are linked with responsibility and code references.
+- [x] Android implementation, colors, typography and architecture have verified source links.
+- [x] Component, class and deployment diagrams include rationale and implementation boundaries.
+- [x] Known differences and unfinished navigation/actions are explicitly documented.
+- [x] Repository, issue, milestone and pull-request links are supplied.
+- [ ] Android team: supply native screenshots for its selected completed screens; Home/Comparison placeholders do not count as finished Figma views.
+- [ ] Carlos / Daniel: capture the updated tab navigation and finish or explicitly delimit the remaining iOS action destinations.
+- [ ] Team: confirm the required 2 × X screen count and platform allocation against the original MS7 activity description. Four iOS screenshots alone do not prove the overall requirement is met.
+- [ ] Team: complete and record peer review; link the populated project board.
+- [ ] Design owners: verify final Figma fidelity, enlarged text and end-to-end navigation on devices/simulators.
+- [ ] Submission owner: send the final wiki URL in Bloque Neón and retain the submission receipt. Submission has not been performed through this wiki edit.
+
+## 8. Android implementation evidence — MS7
+
+Source review: commit `9fc59468e57b10740d58acbc7993d1f5106eae1f`. These links establish implementation scope; they do not replace native-device screenshots or a successful runtime test.
+
+| Feature | Verified source implementation | Remaining evidence or limitation |
+|---|---|---|
+| Login and registration | [AuthScreens.kt](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/app/src/main/java/com/campusmeal/android/feature/auth/AuthScreens.kt) observes [AuthViewModel.kt](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/app/src/main/java/com/campusmeal/android/feature/auth/AuthViewModel.kt) state. Includes field validation, loading, invalid credentials, registration errors and connection-error messages. | Backend authentication success and native screenshots have not been verified in this review. |
+| Inventory | [InventoryScreen.kt](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/app/src/main/java/com/campusmeal/android/feature/inventory/presentation/InventoryScreen.kt) renders content, loading, empty, offline-cache, error and unauthorized states. [InventoryViewModel.kt](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/app/src/main/java/com/campusmeal/android/feature/inventory/presentation/InventoryViewModel.kt) delegates data access to the inventory repository. | Add, Edit and Consume callbacks currently default to empty actions and are not supplied by the navigation graph. Runtime screenshots remain necessary. |
+| Set context | [SetContextScreen.kt](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/app/src/main/java/com/campusmeal/android/feature/context/SetContextScreen.kt) supports time, budget, dietary preferences and delivery preference. [ContextViewModel.kt](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/app/src/main/java/com/campusmeal/android/feature/context/ContextViewModel.kt) validates and builds a restaurant-search request with location and request time. | Capture the completed form and an invalid-input state on Android. |
+| Location permission and fallback | [LocationContextScreen.kt](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/app/src/main/java/com/campusmeal/android/feature/context/LocationContextScreen.kt) requests Android permission and presents allowed, denied, unavailable and manual-campus states. [LocationContextViewModel.kt](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/app/src/main/java/com/campusmeal/android/feature/context/LocationContextViewModel.kt) uses [FusedLocationProvider.kt](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/app/src/main/java/com/campusmeal/android/core/location/FusedLocationProvider.kt) and offers manual campus selection. | Device permission behavior has source evidence but was not exercised in this review. |
+| Restaurant results | [RestaurantResultsPrototypeScreen.kt](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/app/src/main/java/com/campusmeal/android/feature/context/RestaurantResultsPrototypeScreen.kt) filters four static restaurant entries by time, budget, dietary preferences and delivery. It includes an empty-results state. | This screen does not query the restaurant repository. Walking times are fixed sample values, not live distances computed from device location. |
+| Home, Comparison and Profile | [CampusMealNavHost.kt](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/app/src/main/java/com/campusmeal/android/navigation/CampusMealNavHost.kt) connects the implemented routes. | Home is explicitly `HomePlaceholder`; Decision/Comparison and Profile use `RoutePlaceholder`. These are not completed Figma screens. |
+
+### Android architecture: MVVM with repositories
+
+The implemented Android presentation pattern is **Model–View–ViewModel (MVVM)**. Compose screens render observable state and forward user actions to ViewModels. ViewModels expose `StateFlow` and delegate data operations to repository interfaces. Data implementations handle remote APIs or local storage. [AppContainer.kt](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/app/src/main/java/com/campusmeal/android/app/AppContainer.kt) supplies these dependencies through constructors and ViewModel factories.
+
+Concrete example: `InventoryScreen → InventoryViewModel → InventoryRepository → OfflineFirstInventoryRepository`. The screen observes state; the ViewModel decides which loading/content/error state to expose; the repository manages API and cache access. This separation keeps rendering independent of transport and storage details.
+
+```mermaid
+flowchart LR
+  View["Compose screen"] -->|"User action"| VM["ViewModel"]
+  VM -->|"StateFlow UI state"| View
+  VM --> Repo["Repository interface"]
+  Repo --> API["Retrofit API implementation"]
+  Repo --> Cache["Room cache where applicable"]
+  Container["AppContainer"] -.-> VM
+  Container -.-> Repo
+```
+
+This is an evidence-based pattern diagram, not a claim that every planned feature is complete. In particular, [CompareMealOptionsUseCase.kt](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/app/src/main/java/com/campusmeal/android/feature/decision/domain/CompareMealOptionsUseCase.kt) and its repository exist, but the comparison route still renders a placeholder. The default analytics tracker is a no-op and session storage is in memory.
+
+### Android visual implementation
+
+- **Colors:** [Color.kt](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/app/src/main/java/com/campusmeal/android/core/designsystem/Color.kt) defines orange `#E6791C`, yellow `#F1C002`, terracotta `#984511`, sand `#D3BDA6` and light gray `#F3F5F4`, with semantic surface, text and status tokens.
+- **Typography:** [Type.kt](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/app/src/main/java/com/campusmeal/android/core/designsystem/Type.kt) maps the Inter type scale to Material 3 typography with `sp` sizes. Regular, Medium, SemiBold and Bold font files are bundled in `res/font`; the [Inter license](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/9fc59468e57b10740d58acbc7993d1f5106eae1f/android/licenses/Inter-OFL.txt) is included.
+- **Icons and illustrations:** reviewed authentication, inventory and location screens contain text/Canvas-drawn marks. Do not label these as imported Material Symbols assets without additional source evidence.
+- **Verification still required:** native screenshots for the submitted Android views, side-by-side Figma comparison, enlarged-font checks and actual navigation/permission demonstrations. Source definitions alone do not prove visual fidelity.
+
+### Context-aware value demonstrated in source
+
+The context form accepts a user’s available time, spending limit, diet and delivery preference, and the prototype restaurant list changes accordingly. Location can come from the Android provider or a manually selected campus. This supports the intended CampusMeal benefit of reducing unsuitable meal options. The current prototype restaurant filter does not yet use location to recalculate travel times; that part of the value proposition remains planned.
