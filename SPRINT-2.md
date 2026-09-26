@@ -94,39 +94,9 @@ analytics processing. PostgreSQL stores the operational and analytical data.
 
 ## Diagram 1 — System Architecture
 
-```mermaid
-flowchart TD
-    subgraph CLIENTS["Mobile clients"]
-        ANDROID["Android application — Kotlin"]
-        IOS["iOS application — Swift"]
-    end
+<img width="1200" height="720" alt="CampusMeal_system_architecture drawio" src="https://github.com/user-attachments/assets/0a12df14-ce9d-485f-96e7-026acd7ab203" />
 
-    subgraph BACKEND["CampusMeal backend — NestJS"]
-        API["REST API — /api/v1"]
-        AUTH["Authentication module"]
-        CORE["Users and inventory module"]
-        RECOMMEND["Context and recommendation module"]
-        ANALYTICS["Analytics module"]
-    end
-
-    DATABASE[("PostgreSQL database")]
-    EXTERNAL["External restaurant and route services"]
-
-    ANDROID -->|"HTTPS and JSON"| API
-    IOS -->|"HTTPS and JSON"| API
-
-    API --> AUTH
-    API --> CORE
-    API --> RECOMMEND
-    API --> ANALYTICS
-
-    AUTH --> DATABASE
-    CORE --> DATABASE
-    RECOMMEND --> DATABASE
-    ANALYTICS --> DATABASE
-
-    RECOMMEND -->|"Provider adapters"| EXTERNAL
-```
+[Diagram 1 draw.io viewer](https://drive.google.com/file/d/1511Oc2QCfO5j37lTl1YTknNLrCPl18ek/view?usp=sharing)
 
 ### Diagram 1 justification
 
@@ -171,7 +141,7 @@ external restaurant or route data.
 
 <img width="659" height="470" alt="Contextual Recommendation Flow drawio" src="https://github.com/user-attachments/assets/3f5fa37d-d30d-41f4-9f41-53d648132cd5" />
 
-[Diagram 2 archive draw.io](https://drive.google.com/file/d/1Jpp-z1nixkyufj351mgEjY9V4sdamxFD/view?usp=sharing)
+[Diagram 2 viewer draw.io](https://drive.google.com/file/d/1Jpp-z1nixkyufj351mgEjY9V4sdamxFD/view?usp=sharing)
 
 ### Diagram 2 justification
 
