@@ -169,28 +169,9 @@ external restaurant or route data.
 
 ## Diagram 2 — Contextual Recommendation Flow
 
-```mermaid
-sequenceDiagram
-    participant Mobile as Mobile client
-    participant API as NestJS API
-    participant BQ as Recommendation service
-    participant DB as PostgreSQL
-    participant External as External services
+<img width="659" height="470" alt="Contextual Recommendation Flow drawio" src="https://github.com/user-attachments/assets/3f5fa37d-d30d-41f4-9f41-53d648132cd5" />
 
-    Mobile->>API: Request recommendation with JWT and context
-    API->>API: Validate token and request data
-    API->>BQ: Send authenticated user and context
-    BQ->>DB: Read profile, preferences and inventory
-    DB-->>BQ: Return relevant user data
-    BQ->>External: Request nearby places and route estimates
-    External-->>BQ: Return restaurant and travel data
-    BQ->>BQ: Filter, score and explain alternatives
-    BQ->>DB: Store generated recommendation
-    BQ-->>API: Return ranked alternatives
-    API-->>Mobile: Return JSON result and explanation
-    Mobile->>API: Report viewed or selected option
-    API->>DB: Store analytics event
-```
+[Diagram 2 archive draw.io](https://drive.google.com/file/d/1Jpp-z1nixkyufj351mgEjY9V4sdamxFD/view?usp=sharing)
 
 ### Diagram 2 justification
 
