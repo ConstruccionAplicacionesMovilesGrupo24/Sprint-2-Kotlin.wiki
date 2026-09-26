@@ -45,6 +45,7 @@ Each responsible member must contribute to all the elements required to implemen
 - Repository evidence through issues, commits, pull requests, and code reviews.
 
 ## CampusMeal Analytics Pipeline
+
 <img width="543" height="724" alt="Imagen de Analytics pipeline" src="https://github.com/user-attachments/assets/51768956-7251-4c77-8642-08defc3ea70b" />
 
 
