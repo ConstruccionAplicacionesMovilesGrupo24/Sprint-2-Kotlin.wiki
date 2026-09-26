@@ -224,36 +224,9 @@ layer. The NestJS backend uses a modular layered architecture with Strategy
 and Adapter implementations.
 
 ## Diagram 3 — Internal Patterns and Responsibilities
+<img width="1465" height="1025" alt="CampusMeal_internal_patterns_responsibilities drawio" src="https://github.com/user-attachments/assets/8fbece12-64d8-41b9-87db-cfc9cac603fd" />
 
-```mermaid
-flowchart TD
-    subgraph MOBILE["Mobile architecture — Juan Pablo"]
-        UI["Compose or SwiftUI view"]
-        VM["ViewModel — MVVM"]
-        REPOSITORY["Repository pattern"]
-        REMOTE["Remote data source"]
-        UI --> VM
-        VM --> REPOSITORY
-        REPOSITORY --> REMOTE
-    end
-
-    subgraph SERVER["Backend architecture — Natalia"]
-        CONTROLLER["Controller layer"]
-        SERVICE["Application service layer"]
-        STRATEGY["Recommendation strategy"]
-        PORTS["Repository and provider ports"]
-        CONTROLLER --> SERVICE
-        SERVICE --> STRATEGY
-        SERVICE --> PORTS
-    end
-
-    DBADAPTER["PostgreSQL adapter"]
-    APIADAPTER["External-service adapter"]
-
-    REMOTE -->|"REST request"| CONTROLLER
-    PORTS --> DBADAPTER
-    PORTS --> APIADAPTER
-```
+[Diagram 3 viewer draw.io](https://drive.google.com/file/d/1tWoFJg-BLE__aZ5kPqsikXnN8yktzarK/view?usp=sharing)
 
 ### Diagram 3 justification
 
