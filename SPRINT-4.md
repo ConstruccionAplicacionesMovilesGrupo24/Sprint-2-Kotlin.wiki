@@ -266,7 +266,7 @@ Source: [S4-14 release record](https://github.com/ConstruccionAplicacionesMovile
 
 S4-14 / [#51](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/issues/51) remains open. The source record still needs the exact APK build commit, formal Natalia feature/BQ10 and Daniel sync/BQ1 acceptance rows, three integrated harness checks (OutboxBurstActivity, RestaurantCacheCheckActivity, Bq10CheckActivity), exact deployed Render SHA, opening-hours restoration timestamp and distribution recipient/install confirmations. Observed alternatives and synchronization flows below support those specific scenarios without completing blank owner-acceptance rows.
 
-The [ethics video](https://youtu.be/CY06xh7cqT8) is linked by the team. Its rubric compliance was not evaluated during this update. Peer evaluation, course-platform submission, evaluator access/installation and Swift parity or an authorized exception remain separate team responsibilities; no completion is inferred from wiki publication
+The [ethics video](https://youtu.be/CY06xh7cqT8) is linked by the team. Its rubric compliance was not evaluated during this update. Peer evaluation, course-platform submission, evaluator access/installation and Swift parity or an authorized exception remain separate team responsibilities; no completion is inferred from wiki publication.
 
 ### Supporting repository documents
 
