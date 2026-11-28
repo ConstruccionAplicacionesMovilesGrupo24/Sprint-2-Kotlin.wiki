@@ -276,3 +276,24 @@ The [ethics video](https://youtu.be/CY06xh7cqT8) is linked by the team. Its rubr
 - [Profiling protocol](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/a816687ad9c87284bed8f5b67a0d3037038f5c14/android/docs/SPRINT4_PROFILING_PROTOCOL.md)
 - [Micro-optimizations wiki](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/wiki/SPRINT-4-Micro-optimizations)
 - [Evidence and connectivity wiki](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/wiki/SPRINT-4-Evidence)
+
+##7 Kanban board and project management
+
+The team used GitHub issues, milestones, assigned responsibilities and pull requests to track Sprint 4 implementation, validation and documentation.
+
+As part of the final delivery reconciliation, these existing work items were consolidated into a GitHub Projects Kanban board.
+
+**[CampusMeal — Sprint 4 Kanban](https://github.com/orgs/ConstruccionAplicacionesMovilesGrupo24/projects/1/views/1)**
+
+| Status | Issues | Description |
+|---|---:|---|
+| Todo | 0 | No unstarted tasks remain. |
+| In Progress | 1 | S4-14 (#51): integrated release and final acceptance checklist. |
+| Done | 13 | S4-01 through S4-13, covering implementation, profiling, validation and documentation. |
+| **Total** | **14** | **All Sprint 4 tracking issues.** |
+
+The board preserves the original issues, assigned contributors, milestones and repository history. Each work item provides traceability to its implementation and supporting evidence.
+
+The Kanban board was created during final delivery consolidation to reflect the actual state of the existing work items, rather than reconstructing historical workflow transitions.
+
+The board complements the Sprint 4 milestone, individual contributions, pull request reviews and technical evidence described throughout this wiki.
