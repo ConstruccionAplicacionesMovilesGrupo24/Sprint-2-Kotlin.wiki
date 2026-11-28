@@ -10,18 +10,18 @@ Ethics video: https://youtu.be/CY06xh7cqT8
 
 Sprint 4 adds structured restaurant reviews, context-compatible meal alternatives, and a synchronization center with durable performance telemetry. Each contributor delivers a new feature family, a new original business question and two distinct Android destinations. Three micro-optimizations have recorded before/after measurements.
 
-This wiki consolidates the team's existing implementation and evidence. Publication did not run new app tests or collect new measurements. Findings below distinguish source behavior, controlled checks, emulator checks and physical-device observations.
+This wiki consolidates implementation, profiling and the November 27 signed-release evidence. This documentation update did not run new app tests or collect measurements. Findings distinguish controlled checks, emulator work, physical-device observations and the signed 0.5.0 walkthrough.
 
 | Item | Reviewed state |
 |---|---|
-| Android source | [main a816687](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/commit/a816687ad9c87284bed8f5b67a0d3037038f5c14) |
+| Repository/evidence snapshot | [main 66b1953](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/commit/66b1953b60bc5c184a2ab35633138f1c7e2e3a00); original profiling links retain their measured commits. The exact source SHA used to build the final APK is still pending in the release record. |
 | Shared backend source | [main 1910b13](https://github.com/ConstruccionAplicacionesMovilesGrupo24/CampusMealBack/commit/1910b13522dbe2b16d8b6adbcd5954c57fc3892b) |
-| Planned integrated release | 0.5.0, versionCode 5, Room schema 12 |
+| Distributed Android release | CampusMeal 0.5.0, versionCode 5, package `com.campusmeal.android`, Room schema 12; Firebase App Distribution ready-to-test notification supplied by the team |
 | Workflow at publication | S4-01 through S4-13 closed; S4-14 / [#51](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/issues/51) open. PRs #65–#70 are merged; no open Android PRs were listed. |
-| Release acceptance | Signed APK hash, signing-certificate comparison, installed 0.4.0 → 0.5.0 upgrade, common-APK device walkthrough and final distribution remain pending in S4-14. |
+| Release evidence | APK and matching signing-certificate fingerprints recorded; signed 0.4.0 → 0.5.0 in-place upgrade and common-APK walkthrough on SM-S948U1 recorded. See section 6 for scope, artifact identity and remaining acceptance fields. |
 | Platform scope | Android subgroup and shared backend. These pages do not establish Swift feature parity or count iOS views. |
 
-The repository delivery index describes a November 26 review snapshot. This wiki updates workflow state from the current issues and merged PR list while preserving the dates and limits of each original experiment. Older reports remain historical records.
+The delivery index describes a November 26 review snapshot. The release update is based on [S4-14 at 66b1953](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/66b1953b60bc5c184a2ab35633138f1c7e2e3a00/android/docs/SPRINT4_RELEASE.md) and its committed logs/screenshots. The document still carries a draft label and some Pending fields; the executed rows and user-provided Firebase notification establish the outcomes stated here. Older reports remain historical records.
 
 ## Rubric navigation
 
@@ -44,12 +44,12 @@ The repository delivery index describes a November 26 review snapshot. This wiki
 
 | Feature / BQ | Origin | Owner / attribution | Sprint 4 treatment and evidence |
 |---|---|---|---|
-| Authentication/session/profile | S2, extended S3 | Juan Pablo | Preserved Keystore/session generations and account profile; student/analyst sign-in in Natalia §9.2; transient refresh/expiry combinations not re-established in latest walkthrough |
-| Inventory / BQ2 | S2, extended S3 | Juan Pablo | S4-01 adds deduplicated INVENTORY usage event. Scope §3.3: eight scenarios, offline/restart/account change, six server rows across two accounts. Natalia §9.2 shows inventory |
-| Recipe evaluation / BQ3 | S3 | Juan Pablo | S4-05 ingredient indexing; 2 equivalence tests, offline catalog strategy; latest Natalia recipe query returned zero matches |
-| Restaurant search/detail / BQ4 | S2, extended S3 | Natalia | S4-08 removes duplicate Room fetch; PR #65 merged. Natalia §9.2 valid empty nighttime search; A09–A10 positive alternative-to-detail on Juan Pablo's device |
+| Authentication/session/profile | S2, extended S3 | Juan Pablo | Preserved session/profile; signed-release §4.2 records login across the 15-minute access-token lifetime, logout and student→analyst→student switching. Refresh is inferred from continued requests; arbitrary expiry/network failures remain untested. |
+| Inventory / BQ2 | S2, extended S3 | Juan Pablo | S4-01 adds deduplicated INVENTORY usage. Eight scope scenarios plus signed-release upgrade: offline draft retained, submitted once online and visible in inventory. |
+| Recipe evaluation / BQ3 | S3 | Juan Pablo | S4-05 ingredient indexing; two equivalence tests and offline catalogue strategy. Signed-release §4.2 shows six recipes with missing-ingredient explanations. |
+| Restaurant search/detail / BQ4 | S2, extended S3 | Natalia | S4-08 removes duplicate Room fetch. Signed-release vegetarian search returned three compatible restaurants and opened The Garden detail under the documented temporary opening-hours fixture. |
 | Restaurant cache supporting BQ4 | S3 | Natalia | Existing 5/30-minute search/detail policies; S4-08 changes fetch mechanism only, not new view/BQ |
-| Cook / Walk / Order / BQ5 | S2, extended S3 | Daniel | Natalia §9.2 comparison and saved Cook plan; Daniel §5 emulator previous/offline comparison telemetry; latest physical previous-comparison retrieval not independently repeated |
+| Cook / Walk / Order / BQ5 | S2, extended S3 | Daniel | Signed release: online WALK recommendation, offline selection queued, reconnect delivery and saved Walk plan. Earlier emulator evidence covers historical comparison; signed-release retrieval of an older comparison was not independently repeated. |
 | Explanation/selection / BQ8 | S2 | **Carlos, original BQ author; Daniel, Android integration** | Existing impression/selection outbox retained. Not a new S4 BQ |
 | Analytics outbox and adoption / BQ6 | S3 | Daniel | S4 extends dispatcher/retention; scope §3.3 and Daniel §5/5.1; Natalia §9.2 BQ6 month navigation |
 | Zone demand / BQ9 | S3 | Natalia | Reused for BQ10; Natalia §9.2 BQ9 range/zone and suppression; existing exact report cache |
@@ -57,7 +57,7 @@ The repository delivery index describes a November 26 review snapshot. This wiki
 
 The inherited application continues to provide authentication, inventory, recipes, restaurant discovery, meal comparison and analytics. S4-01 adds a deduplicated INVENTORY usage event, closing the known BQ6 instrumentation gap. Existing restaurant usage emitters were already present; the old note describing them as pending is superseded by the current scope and source.
 
-The evidence includes eight inventory-event scenarios across two accounts, offline/restart/account switching, recipe output-equivalence checks, restaurant-cache regression checks and inherited-feature smoke walkthroughs. These support the specifically cited flows. A full same-signed-APK regression, transient refresh/expiry combinations and an interrupted inventory mutation have not all been re-established in the latest walkthrough.
+The evidence includes eight inventory-event scenarios, recipe equivalence checks, restaurant-cache regressions and inherited-feature walkthroughs. S4-14 adds a common signed-APK walkthrough covering authentication/role switching, inventory/recipes, search/detail, comparison/selection and BQ6/BQ9. Dedicated interrupted inventory mutation and arbitrary refresh/expiry failure combinations remain outside those recorded checks. [Signed-release results, §4.1–4.2](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/66b1953b60bc5c184a2ab35633138f1c7e2e3a00/android/docs/SPRINT4_RELEASE.md).
 
 Sources: [frozen scope and inherited gap register](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/a816687ad9c87284bed8f5b67a0d3037038f5c14/android/docs/SPRINT4_SCOPE.md), [Sprint 3 delivery](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/a816687ad9c87284bed8f5b67a0d3037038f5c14/android/docs/SPRINT3_DELIVERY.md), [Natalia's supplemental checks, section 9](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/a816687ad9c87284bed8f5b67a0d3037038f5c14/android/docs/SPRINT4_NATALIA.md#9-supplemental-validation--november-26-2026).
 
@@ -194,7 +194,7 @@ The [all-feature matrix](https://github.com/ConstruccionAplicacionesMovilesGrupo
 | Alternatives / BQ10 | Room v12 bq10_snapshots; account-scoped nonprecise filters in DataStore | Restore matching data and filters without persisting precise device coordinates |
 | Inherited flows | Keystore-backed tokens, Room inventory/catalogue/history/outbox/profile and DataStore context/filters | Session protection, offline reads, durable work and configuration restoration |
 
-Migrations 9→10→11→12 are additive. The controlled v11→v12 test preserved inventory, restaurant-cache timestamp, review draft and pending outbox data. It does not establish the pending installed, release-signed 0.4.0 upgrade.
+Migrations 9→10→11→12 are additive. The controlled v11→v12 test preserved inventory, cache timestamp, review draft and outbox. S4-14 additionally records a signed 0.4.0/schema-9 → 0.5.0/schema-12 update preserving session, an inventory draft and pending events. The v9 state was freshly prepared on the previously distributed 0.4.0 binary after the original long-lived installation was removed. Room schema-12 validation is indirect through successful release opening and use; no release `PRAGMA user_version` dump was collected.
 
 ### 5e. Multithreading and concurrency: where and why
 
@@ -231,9 +231,9 @@ The outbox is durable pending work rather than a disposable read cache. Pending 
 |---|---|---|---|
 | Juan Pablo / reviews | Room v10 `review_drafts`, `review_submissions`, `review_summary_cache` (15 min, LRU 50/account/restaurant entries), `partner_health_reports` (15 min, 20/account); per-account drafts and durable REVIEW outbox | Transactional submit + stable id; invalidation after delivery; account-aware replay; report job replacement; exact historical fallback | S4-04 E1–E15 emulator; §5 phone draft restore, offline submit/reconnect, account switch, windows A/B and offline reopen; no UI 403 test claimed |
 | Natalia / BQ10 | Room v12 `bq10_snapshots`, exact key and contract version, max 20/account/kind, 5 min alternatives/15 min report; DataStore nonprecise filters | `viewModelScope`, cancellation, request revision and account generation guards, coordinator-serialized writes; no replay queue; explicit historical results and retry on reconnect | S4-07 A01–A10, B01–B10, C01–C02, D01–D03; PR #66 42 controlled assertions, 13 selected frames; precise HTTP completion ordering not observed |
-| Daniel / sync + BQ1 | Room v11 outbox attempt/close fields and `performance_reports`, 15 min/20/account, DataStore filters; local bounded crash marker | Durable enqueue, stable ids, unique WorkManager chain, application-scope telemetry, IO marker import; report cancellation; no non-idempotent mutation replay | S4-10 §5 emulator, §5.1 assisted phone crash, lost ack, double retry, account switching and BQ1 fixtures; installed release upgrade blocked |
+| Daniel / sync + BQ1 | Room v11 outbox attempt/close fields and `performance_reports`, 15 min/20/account, DataStore filters; local bounded crash marker | Durable enqueue, stable ids, unique WorkManager chain, application-scope telemetry, IO marker import; report cancellation; no non-idempotent mutation replay | S4-10 §5 emulator, §5.1 assisted phone crash, lost ack, double retry, account switching and BQ1 fixtures; signed-release upgrade now recorded in S4-14; final BQ1 owner acceptance remains Pending |
 
-Source navigation: [Juan Pablo source descriptions](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/a816687ad9c87284bed8f5b67a0d3037038f5c14/android/docs/SPRINT4_JUAN_PABLO.md#2-s4-04--what-was-built); [Natalia repository and DAO](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/f7ace38/android/app/src/main/java/com/campusmeal/android/feature/bq10/Bq10Data.kt), [Natalia ViewModels and screens](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/f7ace38/android/app/src/main/java/com/campusmeal/android/feature/bq10/Bq10Screens.kt); [Daniel implementation and lifecycle](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/a816687ad9c87284bed8f5b67a0d3037038f5c14/android/docs/SPRINT4_DANIEL.md#4-local-storage-cache-threading-and-connectivity). Migrations v9→10, 10→11, 11→12 are additive; [migration source](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/288ad2fbcf33612b696facf0112a65695df4f6a2/android/app/src/main/java/com/campusmeal/android/core/database/DatabaseMigrations.kt). The v11→12 controlled test preserved synthetic inventory, cache timestamp, review draft and pending outbox, and Room validated v12; it does not replace release upgrade.
+Source navigation: [Juan Pablo source descriptions](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/a816687ad9c87284bed8f5b67a0d3037038f5c14/android/docs/SPRINT4_JUAN_PABLO.md#2-s4-04--what-was-built); [Natalia repository and DAO](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/f7ace38/android/app/src/main/java/com/campusmeal/android/feature/bq10/Bq10Data.kt), [Natalia ViewModels and screens](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/f7ace38/android/app/src/main/java/com/campusmeal/android/feature/bq10/Bq10Screens.kt); [Daniel implementation and lifecycle](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/a816687ad9c87284bed8f5b67a0d3037038f5c14/android/docs/SPRINT4_DANIEL.md#4-local-storage-cache-threading-and-connectivity). Migrations v9→10, 10→11, 11→12 are additive; [migration source](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/288ad2fbcf33612b696facf0112a65695df4f6a2/android/app/src/main/java/com/campusmeal/android/core/database/DatabaseMigrations.kt). The v11→12 controlled test preserved synthetic data. The separate S4-14 signed v9→v12 upgrade now validates the installed release path with the fresh fixture and indirect schema-validation limits described above.
 
 ### Current workflow and release handoff
 
@@ -241,9 +241,32 @@ At publication the Android issue list contains only S4-14 / #51 open. The merged
 
 Review ownership remains Natalia → Juan Pablo, Daniel → Natalia and Juan Pablo → Daniel. Natalia's S4-12 reproduction and assisted screen observations are attributed in the value-proposition report. Physical S4-10 rows executed by Juan Pablo are credited to him, while Daniel owns the implementation and emulator work.
 
-The [release document](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/a816687ad9c87284bed8f5b67a0d3037038f5c14/android/docs/SPRINT4_RELEASE.md) prepares 0.5.0/code 5/schema 12. Natalia holds the signing key of the distributed 0.4.0; final acceptance requires matching signing-certificate fingerprints, exact source/APK hashes, the in-place upgrade preserving pending work, same-version physical checks and confirmed distribution. These remain pending, with accountable work in [#51](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/issues/51).
+### Signed artifact, upgrade and Firebase distribution — November 27
 
-iOS parity or an authorized course exception, the ethics video, peer evaluation, course-platform submission and Firebase/Teams notification are separate team obligations. No message, invitation or distribution is asserted by this wiki update.
+| Artifact / check | Recorded result |
+|---|---|
+| Final APK | **CampusMeal 0.5.0 (5)**; Android package `com.campusmeal.android`; Room 12 |
+| Final APK SHA-256 | `0337fb3b1b5b5213506c860069be884b099182d3ef89c10ec8b1515f243243d0` |
+| Distributed 0.4.0 APK SHA-256 | `d23869cc8f65e7b272d1479f588dfc62a4032d462f514cd59773da6190f28a04` |
+| Signing certificate SHA-256, both APKs | `1e1a1c28e65a44b2cda258571034c83439fc388e6e78608aeb5d8474526d12ed` |
+| Signature verification | `apksigner verify --print-certs`, Build Tools 36.0.0, v2 signature; matching certificate, CN=Natalia Espitia, OU=campusmeal |
+| In-place update | `adb install -r` succeeded at 23:04:58 Bogotá; versionCode 4→5; firstInstallTime remained 23:01:32 |
+| Physical device / execution | Juan Pablo, Samsung SM-S948U1, Android 17; November 27, approximately 23:01–23:25 Bogotá |
+| Firebase distribution | Team-provided ready-to-test notification identifies CampusMeal **0.5.0 (5)** and package above. Firebase is the delivery channel; individual evaluator download/install confirmation is not recorded. |
+
+The app reopened offline while signed in, retained the Uniandes/60-minute/COP 40,000 context, an inventory draft and queued events. Reconnection drained the queue; BQ6 eventsReceived changed 645→648 and stayed 648 after 60 seconds. Submitting the retained draft produced one inventory item. Offline review submission survived force-stop/reopen and updated the visible review summary once (6→7, stable after 45 seconds). Offline WALK selection also reached Sent after reconnect. Student analyst-endpoint requests returned 403, with the analytics entry absent from the student profile.
+
+**Upgrade scope:** the original installation from November 19 was accidentally removed before the test. The team reinstalled the exact previously distributed 0.4.0 binary, created a new schema-9 fixture and then upgraded it in place. The result validates that binary/migration path and the prepared data; it does not establish retention of the removed installation's original history. Successful Room opening and use validate schema 12 indirectly on the non-debuggable release.
+
+**Live test fixture:** positive late-night restaurant results used an authorized temporary Friday 22:00→04:00 opening period on five active restaurants. Prior hours are committed in the evidence directory. The restoration time remains Pending in the source record; those availability-dependent results must be read with this fixture. No price/menu changes are claimed by the test.
+
+Source: [S4-14 release record](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/66b1953b60bc5c184a2ab35633138f1c7e2e3a00/android/docs/SPRINT4_RELEASE.md) · [steps.log and screenshots](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/tree/66b1953b60bc5c184a2ab35633138f1c7e2e3a00/android/docs/evidence/sprint4/s4-14-release) · [full signed-release coverage](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/wiki/SPRINT-4-Evidence#signed-050-physical-device-walkthrough).
+
+### Remaining acceptance and team submission
+
+S4-14 / [#51](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/issues/51) remains open. The source record still needs the exact APK build commit, formal Natalia feature/BQ10 and Daniel sync/BQ1 acceptance rows, three integrated harness checks (OutboxBurstActivity, RestaurantCacheCheckActivity, Bq10CheckActivity), exact deployed Render SHA, opening-hours restoration timestamp and distribution recipient/install confirmations. Observed alternatives and synchronization flows below support those specific scenarios without completing blank owner-acceptance rows.
+
+The [ethics video](https://youtu.be/CY06xh7cqT8) is linked by the team. Its rubric compliance was not evaluated during this update. Peer evaluation, course-platform submission, evaluator access/installation and Swift parity or an authorized exception remain separate team responsibilities; no completion is inferred from wiki publication.
 
 ### Supporting repository documents
 
