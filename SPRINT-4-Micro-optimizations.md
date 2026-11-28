@@ -4,7 +4,15 @@
 
 This page addresses rubric item 3: identify repeated work, implement a small change, demonstrate equivalent behavior and evaluate before/after performance with profiling evidence. It consolidates existing team measurements. The wiki publication did not rerun the experiments.
 
-**Source snapshot:** Android a816687ad9c87284bed8f5b67a0d3037038f5c14. PR #65 is now merged and S4-08/#45 is closed; references to its evidence head preserve the original measured version. The other optimization issues #41 and #50 are also closed.
+**Profiling source snapshot:** Android a816687ad9c87284bed8f5b67a0d3037038f5c14. PR #65 is now merged and S4-08/#45 is closed; references to its evidence head preserve the original measured version. The other optimization issues #41 and #50 are also closed.
+
+## Final release context — S4-14
+
+CampusMeal **0.5.0 (5)** is available through Firebase App Distribution according to the team's ready-to-test notification. The final APK SHA-256 is `0337fb3b1b5b5213506c860069be884b099182d3ef89c10ec8b1515f243243d0`; the release record verifies that its signing certificate matches distributed 0.4.0. S4-14 adds a signed in-place upgrade and physical functional walkthrough on SM-S948U1. [Release record at 66b1953](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/66b1953b60bc5c184a2ab35633138f1c7e2e3a00/android/docs/SPRINT4_RELEASE.md) · [Signed-device evidence](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/wiki/SPRINT-4-Evidence#signed-050-physical-device-walkthrough).
+
+The final release notes include ingredient lookup, single-fetch restaurant caching and lighter event timestamping. The before/after numbers below retain their original profile APKs, devices, source commits and workloads. The signed-release walkthrough adds functional evidence; it does not constitute a new before/after performance experiment. The exact source SHA used for the signed APK is still Pending in the release record.
+
+Section 4.3 still leaves the integrated OutboxBurstActivity, RestaurantCacheCheckActivity and Bq10CheckActivity smoke rows Pending. No new profiler captures, CPU/energy results or phone measurements for Daniel are inferred from distribution. Original paired measurements and their limitations remain unchanged.
 
 ## Measurement protocol
 
