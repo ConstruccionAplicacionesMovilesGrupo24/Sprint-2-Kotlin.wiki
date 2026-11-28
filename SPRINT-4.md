@@ -20,6 +20,7 @@ This wiki consolidates implementation, profiling and the November 27 signed-rele
 | Workflow at publication | S4-01 through S4-13 closed; S4-14 / [#51](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/issues/51) open. PRs #65–#70 are merged; no open Android PRs were listed. |
 | Release evidence | APK and matching signing-certificate fingerprints recorded; signed 0.4.0 → 0.5.0 in-place upgrade and common-APK walkthrough on SM-S948U1 recorded. See section 6 for scope, artifact identity and remaining acceptance fields. |
 | Platform scope | Android subgroup and shared backend. These pages do not establish Swift feature parity or count iOS views. |
+| Repository workflow and Kanban project management | Section 7 |
 
 The delivery index describes a November 26 review snapshot. The release update is based on [S4-14 at 66b1953](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/66b1953b60bc5c184a2ab35633138f1c7e2e3a00/android/docs/SPRINT4_RELEASE.md) and its committed logs/screenshots. The document still carries a draft label and some Pending fields; the executed rows and user-provided Firebase notification establish the outcomes stated here. Older reports remain historical records.
 
