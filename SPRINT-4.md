@@ -1,6 +1,6 @@
 # Sprint 4 — CampusMeal Android
 
-**Team 24 — Kotlin subgroup:** Juan Pablo Bedoya (@bedoya0611), Natalia Espitia (@NataliaEspitia) and Daniel Vargas (@dvargasl2).
+**Team 24 — Kotlin subgroup:** Juan Pablo Bedoya (@bedoya0611), Natalia Espitia (@NataliaEspitia) and Daniel Vargas (@dvargasl2)
 
 [Micro-optimizations and before/after measurements](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/wiki/SPRINT-4-Micro-optimizations) · [Connectivity, screenshots and acceptance evidence](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/wiki/SPRINT-4-Evidence)
 
