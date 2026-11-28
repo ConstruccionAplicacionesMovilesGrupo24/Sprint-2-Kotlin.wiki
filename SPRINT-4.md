@@ -277,7 +277,7 @@ The [ethics video](https://youtu.be/CY06xh7cqT8) is linked by the team. Its rubr
 - [Micro-optimizations wiki](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/wiki/SPRINT-4-Micro-optimizations)
 - [Evidence and connectivity wiki](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/wiki/SPRINT-4-Evidence)
 
-##7 Kanban board and project management
+## 7. Kanban board and project management
 
 The team used GitHub issues, milestones, assigned responsibilities and pull requests to track Sprint 4 implementation, validation and documentation.
 
