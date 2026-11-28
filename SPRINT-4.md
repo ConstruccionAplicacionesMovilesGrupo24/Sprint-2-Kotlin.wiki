@@ -286,6 +286,8 @@ The team used GitHub issues, milestones, assigned responsibilities and pull requ
 As part of the final delivery reconciliation, these existing work items were consolidated into a GitHub Projects Kanban board.
 
 **[CampusMeal — Sprint 4 Kanban](https://github.com/orgs/ConstruccionAplicacionesMovilesGrupo24/projects/1/views/1)**
+<img width="922" height="442" alt="image" src="https://github.com/user-attachments/assets/1eb15c99-47e7-43cc-b7cd-f38b19c8d0a8" />
+
 
 | Status | Issues | Description |
 |---|---:|---|
