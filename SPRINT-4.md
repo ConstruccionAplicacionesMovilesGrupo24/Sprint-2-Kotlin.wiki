@@ -243,7 +243,7 @@ Review ownership remains Natalia → Juan Pablo, Daniel → Natalia and Juan Pab
 
 The [release document](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/blob/a816687ad9c87284bed8f5b67a0d3037038f5c14/android/docs/SPRINT4_RELEASE.md) prepares 0.5.0/code 5/schema 12. Natalia holds the signing key of the distributed 0.4.0; final acceptance requires matching signing-certificate fingerprints, exact source/APK hashes, the in-place upgrade preserving pending work, same-version physical checks and confirmed distribution. These remain pending, with accountable work in [#51](https://github.com/ConstruccionAplicacionesMovilesGrupo24/Sprint-2-Kotlin/issues/51).
 
-iOS parity or an authorized course exception, the ethics video, peer evaluation, course-platform submission and Firebase/Teams notification are separate team obligations. No message, invitation or distribution is asserted by this wiki update.
+iOS parity or an authorized course exception, the ethics video, peer evaluation, course-platform submission and Firebase/Teams notification are separate team obligations. No message, invitation or distribution is asserted by this wiki update
 
 ### Supporting repository documents
 
