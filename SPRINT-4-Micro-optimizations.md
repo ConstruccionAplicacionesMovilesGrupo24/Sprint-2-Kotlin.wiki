@@ -129,4 +129,4 @@ This is a plot of extracted per-run values, not a profiler screenshot.
 - The Room change halves successful fresh-path DAO fetches. Only the controlled large search has disjoint elapsed-time ranges for both whole burst and read/decode sum.
 - UTC formatting improves on the measured emulator. The whole Room/session event-admission duration does not show a benefit beyond variation.
 - None of these measurements demonstrates network round-trip, battery/energy, memory-allocation or student decision-time improvement.
-- Same-region profiler screenshot pairs are not supplied for every experiment. Published logs/CSVs and code support the numerical results, with the original-trace availability limitations documented.
+- Same-region profiler screenshot pairs are not supplied for every experiment. Published logs/CSVs and code support the numerical results, with the original-trace availability limitations documented
