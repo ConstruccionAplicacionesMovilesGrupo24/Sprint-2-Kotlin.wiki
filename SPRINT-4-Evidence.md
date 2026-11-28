@@ -152,4 +152,4 @@ Natalia holds the distributed signing key; Daniel coordinates release and Juan P
 
 The course also requires real-device operation, official evaluator access, ethics video, peer evaluation and repository collaboration. The team has linked the [ethics video](https://youtu.be/CY06xh7cqT8); its rubric compliance was not reviewed here. Firebase 0.5.0 availability and the signed-device record are documented above. Course-platform submission, evaluator installation, peer evaluation and Swift parity/authorized exception are not established by this wiki update.
 
-Use the official course instructions for recipients, naming and deadlines, and the current S4-14 record for the actual signed artifact.
+Use the official course instructions for recipients, naming and deadlines, and the current S4-14 record for the actual signed artifact
